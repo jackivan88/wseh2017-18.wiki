@@ -2,13 +2,13 @@
 
 ### Orientation
 
-Orientation | [Lesson Plan](Orientation.html)
+[[Orientation]]
 
 ### Chapter 1 The World of Geography
 
-Chapter 1.1 The Five Themes of Geography | [Lesson Plan](Chapter 1.1 The Five Themes of Geography.html)
+[[Chapter 1.1 The Five Themes of Geography]]
 
-Chapter 1.2 The Geographer's Tools | [Lesson Plan](Chapter 2.2 The Geographer's Tools.html)
+[[Chapter 1.2 The Geographer's Tools]]
 
 ### Chapter 2 Earth's Physical Geography
 
@@ -32,11 +32,11 @@ Chapter 3.4 Political Systems
 
 ### Chapter 4 Cultures of the World 
 
-Chapter 4.1 Understanding Culture | [Lesson Plan](Chapter 4.1 Understanding Culture.html)
+[[Chapter 4.1 Understanding Culture]]
 
-Chapter 4.2 Culture and Society | [Lesson Plan](Chapter 4.2 Culture and Society.html)
+[[Chapter 4.2 Culture and Society]]
 
-Chapter 4.3 Cultural Change | [Lesson Plan](Chapter 4.3 Cultural Change.html)
+[[Chapter 4.3 Cultural Change]]
 
 ### Chapter 5 Interacting with Our Environment
 
