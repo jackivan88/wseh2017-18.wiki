@@ -19,27 +19,6 @@ Periods: 3.5
 2. Discover five ways to look at Earth.
 3. Reread or read ahead to clarify the meaning of unfamiliar words and ideas.
 
-## Opening Instructions
-
-### Period 1
-
-1. Find your new assigned seat
-2. Write down tonight's homework in your planner and leave your planner on your desk for me to sign
-3. Review the syllabus in preparation for the Class Supply List Quiz
-
-### Period 2
-
-1. Write down tonight's homework in your planner and leave your planner on your desk for me to sign
-2. Log into your computer and open Google Chrome
-3. Go to Socrative.com and log in as a student
-4. Type in OLINDA for the room name and your first and last name when asked
-5. Review the syllabus in preparation for the Class Procedures Quiz
-
-### Period 3
-
-1. Write down tonight's homework in your planner and leave your planner on your desk for me to sign
-2. Make sure you have all your class supplies ready for the quiz
-
 ## Assessment
 
 1. Class Supply List Quiz (9/8)
@@ -89,20 +68,9 @@ Periods: 3.5
 
 ## Homework
 
-### Period 1
-
 1. Prepare for Chapter 1.1 Terms Quiz (9/14)
 2. Sign up for Quizlet and join the class
-
-### Period 2
-
-1. Prepare for Chapter 1.1 Terms Quiz (9/14)
-2. Quizlet: Chapter 1 Terms
-
-### Period 3
-
-1. Prepare for Chapter 1.1 Terms Quiz (9/14)
-2. Quizlet: Chapter 1 Terms
+3. Quizlet: Chapter 1 Terms
 
 ## After the Lesson
 
