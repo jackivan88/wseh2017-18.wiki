@@ -1,5 +1,5 @@
 Text: WSEH pp. 10-13  
-Periods: 3.5
+Periods: 6
 
 ## Before the Lesson
 
