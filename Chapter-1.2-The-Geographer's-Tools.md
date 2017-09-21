@@ -17,11 +17,6 @@ Periods: 4
 3. Learn how to read maps.
 4. Paraphrase to clarify the meaning of unfamiliar words and ideas.
 
-## Opening Instructions
-
-1. Write down tonight's homework in your planner and leave your planner on your desk for me to sign
-2. Prepare for the Chapter 1.1 Terms Quiz
-
 ## Assessment
 
 1. Chapter 1.1 Terms Quiz
@@ -29,7 +24,7 @@ Periods: 4
 ## Prior Knowledge
 
 1. Review Chapter 1.1 Assessment
-2. K-W-L: The Geographer's Tools
+2. K-W-L: Globes and Maps
 3. Look Ahead: Chapter 1.2 Assessment (p. 22)
 
 ## Guided Instruction
