@@ -12,13 +12,13 @@
 
 ### Chapter 2 Earth's Physical Geography
 
-Chapter 2.1 Our Planet, Earth
+[[Chapter 2.1 Our Planet, Earth]]
 
-Chapter 2.2 Forces Shaping Earth
+[[Chapter 2.2 Forces Shaping Earth]]
 
-Chapter 2.3 Climate and Weather
+[[Chapter 2.3 Climate and Weather]]
 
-Chapter 2.4 How Climate Affects Vegetation
+[[Chapter 2.4 How Climate Affects Vegetation]]
 
 ### Chapter 3 Earth's Human Geography
 
