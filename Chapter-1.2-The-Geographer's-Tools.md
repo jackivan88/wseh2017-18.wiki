@@ -60,7 +60,7 @@ Periods: 4
 
 ## Assessment
 
-1. Reading Check: What are the advantages and disadvantages of each way or showing Earth's surface?
+1. Reading Check: What are the advantages and disadvantages of each way of showing Earth's surface?
 
 ## Guided Instruction
 
