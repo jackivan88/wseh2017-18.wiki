@@ -37,6 +37,8 @@ Periods: 6
 1. Review and explain the lesson objectives
 2. Log into Quizlet
 3. Vocabulary Builder
+    - **geography:** the study of Earth
+    - **cardinal directions:** the directions north, east, south, and west
     - **latitude:** the distance north or south of Earth's equator, in degrees
     - **longitude:** the distance east or west of the Prime Meridian, in degrees
     - **hemisphere:** a half of Earth
