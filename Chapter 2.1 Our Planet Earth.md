@@ -1,0 +1,44 @@
+Text: WSEH pp. 28-32 
+Periods: 3
+
+## Before the Lesson
+
+1. Print K-W-L charts
+1. Prepare index cards for Think-Share-Consensus: Polar Zones activity
+
+## Objectives
+
+1. Learn about Earth's movement in relation to the sun.
+1. Explore seasons and latitude.
+1. Use context clues from surrounding phrases to determine the meaning of unfamiliar words.
+
+## Prior Knowledge
+
+1. K-W-L: The Sun, Seasons, and Latitude
+
+## Guided Instruction
+
+1. Preview Key Terms
+    - **orbit:** the path one body makes as it circles around another
+    - **revolution:** circular motion
+    - **axis:** an imaginary line between the North and South poles, around which Earth turns
+    - **rotation:** a complete turn
+1. Think-Share-Consensus: Based on context clues in the following sentence, what definition would you create for _polar zones_? "The areas high above the Arctic Circle and below the Antarctic Circle are the high latitudes, or the polar zones." Think about your answer, then write your definition on your index card. Share with your partner and then come to a consensus on a good definition. Write that definition on your pair card.
+
+## Guided Practice
+
+
+
+## Independent Practice
+
+
+
+## Assessment
+
+
+
+## Homework
+
+
+
+## After the Lesson
