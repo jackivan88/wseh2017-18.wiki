@@ -12,7 +12,7 @@
 
 ### Chapter 2 Earth's Physical Geography
 
-[[Chapter 2.1 Our Planet, Earth]]
+[[Chapter 2.1 Our Planet Earth]]
 
 [[Chapter 2.2 Forces Shaping Earth]]
 
