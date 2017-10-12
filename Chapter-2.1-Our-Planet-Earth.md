@@ -23,7 +23,11 @@ Periods: 3
     - **revolution:** circular motion
     - **axis:** an imaginary line between the North and South poles, around which Earth turns
     - **rotation:** a complete turn
-1. Think-Share-Consensus: Based on context clues in the following sentence, what definition would you create for _polar zones_? "The areas high above the Arctic Circle and below the Antarctic Circle are the high latitudes, or the polar zones." Think about your answer, then write your definition on your index card. Share with your partner and then come to a consensus on a good definition. Write that definition on your pair card.
+1. Preview High-Use Vocabulary
+    - **standard:** something set up as a rule or model with which others are compared
+    - **relative:** as compared with someone or something else
+1. Think-Share-Consensus: Take out a blank piece of notebook paper. Based on context clues in the following sentence, what definition would you create for _polar zones_? "The areas high above the Arctic Circle and below the Antarctic Circle are the high latitudes, or the polar zones." Think about your answer, then write your definition on your paper. Share with your partner and then come to a consensus on a good definition. Write that definition on your paper in a different color. Be prepared to share with the class.
+1. Paragraph Shrinking: Earth and the Sun pp.28-29
 
 ## Guided Practice
 
