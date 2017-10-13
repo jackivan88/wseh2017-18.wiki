@@ -1,4 +1,4 @@
-Text: WSEH pp. 28-32 
+Text: WSEH pp. 28-32  
 Periods: 3
 
 ## Before the Lesson
@@ -31,18 +31,16 @@ Periods: 3
 
 ## Guided Practice
 
-
+1. Rally Swap: What is the relationship between Earth's rotation and time zones?
+1. Rally Swap: How would the cycle of day and night be affected if Earth's rotation were slower?
+1. Rally Swap: Why is every fourth year a leap year with 366 days?
 
 ## Independent Practice
 
-
+1. Graphic Organizer: Copy the graphic organizer from the Taking Notes section on p. 28. Then fill in the Rotation and Day and Night boxes with the information you've just learned.
 
 ## Assessment
 
-
-
-## Homework
-
-
+1. Reading Check: What is the connection between Earth's rotation and the change from day to night?
 
 ## After the Lesson
