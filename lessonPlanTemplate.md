@@ -7,34 +7,24 @@ Periods: n.n
 
 ## Objectives
 
-
-
-## Opening Instructions
-
-1. Write down tonight's homework in your planner and leave your planner on your desk for me to sign
+1. 
 
 ## Prior Knowledge
 
-
+1. 
 
 ## Guided Instruction
 
-
+1. 
 
 ## Guided Practice
 
-
+1. 
 
 ## Independent Practice
 
-
+1. 
 
 ## Assessment
 
-
-
-## Homework
-
-
-
-## After the Lesson
+1. 
