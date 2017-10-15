@@ -18,7 +18,13 @@ Periods: 3
 
 ## Guided Instruction
 
-1. 
+1. Preview Key Terms
+    * 
+1. Preview High Use Vocabulary
+    * **force:** _n._ strength, power, energy
+    * **collide:** _v._ to crash against each other
+    * **surge:** _v._ to swell and move with force
+    * **splinter:** _v._ to split into fragments or parts
 
 ## Guided Practice
 
