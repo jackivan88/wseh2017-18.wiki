@@ -1,5 +1,5 @@
-Text: WSEH pp. nnn-nnn  
-Periods: n.n
+Text: WSEH pp. 33-39  
+Periods: 3
 
 ## Before the Lesson
 
@@ -46,7 +46,7 @@ Periods: n.n
 
 ## Independent Practice
 
-1. Concept Map: 
+1. Concept Map: Forces Inside Earth
 
 ## Assessment
 
@@ -66,7 +66,7 @@ Periods: n.n
 
 ## Independent Practice
 
-1. 
+1. Concept Map: Forces on Earth's Surface
 
 ## Assessment
 
