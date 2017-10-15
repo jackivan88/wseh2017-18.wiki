@@ -19,7 +19,13 @@ Periods: 3
 ## Guided Instruction
 
 1. Preview Key Terms
-    * 
+    * **core:** the sphere of very hot metal at the center of Earth
+    * **mantle:** the thick layer around Earth's core
+    * **crust:** the thin, rocky layer on Earth's surface
+    * **magma:** soft, nearly molten rock
+    * **plate:** a huge block of Earth's crust
+    * **weathering:** a process that breaks rocks down into small pieces
+    * **erosion:** the removal of small pieces of rock by water, ice, or wind
 1. Preview High Use Vocabulary
     * **force:** _n._ strength, power, energy
     * **collide:** _v._ to crash against each other
