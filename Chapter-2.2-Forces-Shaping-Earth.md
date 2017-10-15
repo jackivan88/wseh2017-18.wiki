@@ -1,0 +1,74 @@
+Text: WSEH pp. nnn-nnn  
+Periods: n.n
+
+## Before the Lesson
+
+1. 
+
+## Objectives
+
+1. Learn about the planet Earth.
+1. Explore the forces inside Earth.
+1. Explore the forces on Earth's surface.
+1. Use context clues, such as restatement, to determine the meaning of an unfamiliar word or phrase.
+
+## Prior Knowledge
+
+1. K-W-L: Forces Shaping Earth
+
+## Guided Instruction
+
+1. 
+
+## Guided Practice
+
+1. 
+
+## Independent Practice
+
+1. Concept Map: Understanding Earth
+
+## Assessment
+
+1. Reading Check: Which layer of Earth contains all of its landforms?
+
+## Prior Knowledge
+
+1. K-W-L: Forces Shaping Earth
+
+## Guided Instruction
+
+1. 
+
+## Guided Practice
+
+1. 
+
+## Independent Practice
+
+1. Concept Map: 
+
+## Assessment
+
+1. Reading Check: How do continents move apart?
+
+## Prior Knowledge
+
+1. K-W-L: Forces Shaping Earth
+
+## Guided Instruction
+
+1. 
+
+## Guided Practice
+
+1. 
+
+## Independent Practice
+
+1. 
+
+## Assessment
+
+1. Reading Check: What landforms are products of weathering and erosion?
+1. Chapter 2.2 Assessment (p. 39)
