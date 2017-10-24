@@ -34,7 +34,7 @@ Periods: 3
 
 ## Guided Practice
 
-1. 
+1. Listen-and-Write: On a blank piece of notebook paper, write your name, the period, and the title: _Chapter 2.2 Key Terms and Vocabulary_. write the key terms and their definitions as a numbered list. Then write the words **force**, **collide**, **surge**, and **splinter** as a new numbered list.
 
 ## Independent Practice
 
