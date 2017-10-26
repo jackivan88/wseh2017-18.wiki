@@ -3,7 +3,8 @@ Periods: 3
 
 ## Before the Lesson
 
-1. Prepare Rally Swap: Understanding Earth handout
+1. Prepare _Rally Swap: Understanding Earth_ handout
+1. Prepare _Rally Swap: Forces Inside Earth_ handout
 
 ## Objectives
 
