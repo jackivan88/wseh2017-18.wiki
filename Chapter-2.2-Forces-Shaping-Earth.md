@@ -57,14 +57,19 @@ Periods: 3
 
 ## Guided Instruction
 
-1. 
+1. Rally Read: Forces Inside Earth (pp. 36-38)
+1. Discussion: How Continents Move
 
 ## Guided Practice
 
-1. 
+1. Rally Swap: What forces inside Earth cause mountains to form?
+1. Rally Swap: Which different forces inside Earth cause volcanoes in Hawaii and earthquakes in California?
+1. Rally Swap: How do some scientists believe that continents move?
+1. Rally Swap: How can magma cause the plates that carry the continents to move apart?
 
 ## Independent Practice
 
+1. Draw Something: Use the map on pp. 140-41, draw what you think Earth might look like if all the continents were fit together like puzzle pieces.
 1. Concept Map: Forces Inside Earth
 
 ## Assessment
