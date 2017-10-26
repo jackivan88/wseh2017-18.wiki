@@ -3,7 +3,7 @@ Periods: 3
 
 ## Before the Lesson
 
-1. 
+1. Prepare Rally Swap: Understanding Earth handout
 
 ## Objectives
 
@@ -36,6 +36,12 @@ Periods: 3
 
 1. Listen-and-Write: On a blank piece of notebook paper, write your name, the period, and the title: _Chapter 2.2 Key Terms and Vocabulary_. write the key terms and their definitions as a numbered list, with a blank line between each one. Then write the words **force**, **collide**, **surge**, and **splinter** as a new numbered list, with a blank line between each one.
 1. Rally Read: Understanding Earth (pp. 33-35)
+1. Rally Swap: What problems might you have if you tried to dig beneath Earth's crust?
+1. Rally Swap: What is the atmosphere and why is it important to our survival on Earth?
+1. Rally Swap: If the oceans hold about 97% of Earth's water, about how much of Earth's water is fresh water?
+1. Rally Swap: What are the four basic types of landforms on Earth's surface?
+1. Rally Swap: What landforms do we have in Pine Bush?
+1. Rally Swap: What is a good definition for _atmosphere_?
 
 ## Independent Practice
 
