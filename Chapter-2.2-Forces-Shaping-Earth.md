@@ -32,11 +32,11 @@ Periods: 3
     * **collide:** _v._ to crash against each other
     * **surge:** _v._ to swell and move with force
     * **splinter:** _v._ to split into fragments or parts
+1. Listen-and-Write: On a blank piece of notebook paper, write your name, the period, and the title: _Chapter 2.2 Key Terms and Vocabulary_. write the key terms and their definitions as a numbered list, with a blank line between each one. Then write the words **force**, **collide**, **surge**, and **splinter** as a new numbered list, with a blank line between each one.
+1. Rally Read: Understanding Earth (pp. 33-35)
 
 ## Guided Practice
 
-1. Listen-and-Write: On a blank piece of notebook paper, write your name, the period, and the title: _Chapter 2.2 Key Terms and Vocabulary_. write the key terms and their definitions as a numbered list, with a blank line between each one. Then write the words **force**, **collide**, **surge**, and **splinter** as a new numbered list, with a blank line between each one.
-1. Rally Read: Understanding Earth (pp. 33-35)
 1. Rally Swap: What problems might you have if you tried to dig beneath Earth's crust?
 1. Rally Swap: What is the atmosphere and why is it important to our survival on Earth?
 1. Rally Swap: If the oceans hold about 97% of Earth's water, about how much of Earth's water is fresh water?
