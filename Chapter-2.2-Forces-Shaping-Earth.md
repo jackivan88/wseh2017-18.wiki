@@ -5,6 +5,7 @@ Periods: 3
 
 1. Prepare _Rally Swap: Understanding Earth_ handout
 1. Prepare _Rally Swap: Forces Inside Earth_ handout
+1. Prepare _Rally Swap: Forces on Earth's Surface_ handout
 
 ## Objectives
 
@@ -46,7 +47,7 @@ Periods: 3
 
 ## Independent Practice
 
-1. Concept Map: Understanding Earth
+1. Concept Map: Forces Shaping Earth
 
 ## Assessment
 
@@ -71,7 +72,7 @@ Periods: 3
 ## Independent Practice
 
 1. Draw Something: Use the map on pp. 140-41, draw what you think Earth might look like if all the continents were fit together like puzzle pieces.
-1. Concept Map: Forces Inside Earth
+1. Concept Map: Forces Shaping Earth
 
 ## Assessment
 
@@ -83,15 +84,18 @@ Periods: 3
 
 ## Guided Instruction
 
-1. 
+1. Discussion: Earth's Age
+1. Paragraph Shrinking: Forces on Earth's Surface (p. 39)
 
 ## Guided Practice
 
-1. 
+1. Rally Swap: What is weathering?
+1. Rally Swap: How is weathering different from erosion?
+1. Rally Swap: How do you think erosion and weathering might change this region in the next 1,000 years?
 
 ## Independent Practice
 
-1. Concept Map: Forces on Earth's Surface
+1. Concept Map: Forces Shaping Earth
 
 ## Assessment
 
