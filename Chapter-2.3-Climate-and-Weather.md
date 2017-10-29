@@ -1,0 +1,29 @@
+Text: _WSEH_ pp. 40-47  
+Periods: 6
+
+## Before the Lesson
+
+1. 
+
+## Objectives
+
+1. Learn about weather and climate.
+1. Explore latitude, landforms, and precipitation.
+1. Discover how oceans affect climate.
+1. Use context clues that give a comparison to determine the meaning of a word or phrase.
+
+## Guided Instruction
+
+1. 
+
+## Guided Practice
+
+1. 
+
+## Independent Practice
+
+1. 
+
+## Assessment
+
+1. 
