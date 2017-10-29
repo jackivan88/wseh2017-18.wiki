@@ -26,4 +26,53 @@ Periods: 6
 
 ## Assessment
 
+1. Reading Check: What is the difference between weather and climate?
+
+## Guided Instruction
+
 1. 
+
+## Guided Practice
+
+1. 
+
+## Independent Practice
+
+1. 
+
+## Assessment
+
+1. Reading Check: How does latitude affect temperature?
+
+## Guided Instruction
+
+1. 
+
+## Guided Practice
+
+1. 
+
+## Independent Practice
+
+1. 
+
+## Assessment
+
+1. Reading Check: During the summer, are places near the ocean warmer or cooler than places inland?
+
+## Guided Instruction
+
+1. 
+
+## Guided Practice
+
+1. 
+
+## Independent Practice
+
+1. 
+
+## Assessment
+
+1. Reading Check: Which storms cover larger areas, tornadoes or hurricanes?
+1. Chapter 2.3 Assessment
