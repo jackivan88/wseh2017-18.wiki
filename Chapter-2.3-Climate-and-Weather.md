@@ -19,6 +19,11 @@ Periods: 6
 ## Guided Instruction
 
 1. Preview Key Terms
+    * **weather:** the condition of the air and sky from day to day
+    * **precipitation:** water that falls to the ground as rain, sleet, hail, or snow
+    * **temperature:** how hot or cold the air is
+    * **climate:** the average weather over many years
+    * **tropical cyclone:** an intense wind and rain storm that forms over oceans in the tropics
 1. Preview High Use Vocabulary
     * **indirect:** _adj._ not direct or straight, by a longer way
     * **distribute:** _v._ to give or spread out
