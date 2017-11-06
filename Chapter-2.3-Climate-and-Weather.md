@@ -3,7 +3,9 @@ Periods: 6
 
 ## Before the Lesson
 
-1. 
+1. Prepare _K-W-L: Climate and Weather_ handout
+1. Prepare _Rally Swap: Weather or Climate? and Why Climates Vary_ handout
+1. Prepare _Chapter 2.3 Outline_ handout
 
 ## Objectives
 
@@ -31,30 +33,21 @@ Periods: 6
 
 ## Guided Practice
 
-1. 
+1. Think-Share-Consensus: Which side of a mountain will get more rain, the side facing the wind, or the side facing away?
+1. Rally Swap: What is climate?
+1. Rally Swap: Why do climates vary?
+1. Rally Swap: How is weather measured?
+1. Rally Swap: What is precipitation?
+1. Rally Swap: What forms can precipitation take?
+1. Rally Swap: Once rain has fallen, how does water return to the ocean?
 
 ## Independent Practice
 
-1. 
+1. Chapter 2.3 Outline
 
 ## Assessment
 
 1. Reading Check: What is the difference between weather and climate?
-
-## Guided Instruction
-
-1. 
-
-## Guided Practice
-
-1. 
-
-## Independent Practice
-
-1. 
-
-## Assessment
-
 1. Reading Check: How does latitude affect temperature?
 
 ## Guided Instruction
