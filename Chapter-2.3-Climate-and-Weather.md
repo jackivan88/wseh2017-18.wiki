@@ -19,6 +19,10 @@ Periods: 6
 ## Guided Instruction
 
 1. Preview Key Terms
+1. Preview High Use Vocabulary
+    * **indirect:** _adj._ not direct or straight, by a longer way
+    * **distribute:** _v._ to give or spread out
+1. Rally Read: Weather or Climate? and Why Climates Vary (pp. 40-41)
 
 ## Guided Practice
 
