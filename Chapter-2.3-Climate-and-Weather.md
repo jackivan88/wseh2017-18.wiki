@@ -12,9 +12,13 @@ Periods: 6
 1. Discover how oceans affect climate.
 1. Use context clues that give a comparison to determine the meaning of a word or phrase.
 
+## Prior Knowledge
+
+1. K-W-L: Climate and Weather
+
 ## Guided Instruction
 
-1. 
+1. Preview Key Terms
 
 ## Guided Practice
 
