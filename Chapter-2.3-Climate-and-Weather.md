@@ -52,15 +52,25 @@ Periods: 6
 
 ## Guided Instruction
 
-1. 
+1. Discussion: Air Circulation and Wind and The World: Precipitation (pp. 42-43)
+1. Rally Read: Oceans and Climates (pp. 43-45)
 
 ## Guided Practice
 
-1. 
+1. Rally Swap: What do wind and air currents move?
+1. Rally Swap: How are they affected by latitude?
+1. Rally Swap: What happens when air rises?
+1. Rally Swap: What happens when air sinks?
+1. Rally Swap: Why does Western Europe have a milder climate than other regions at the same latitude?
+1. Rally Swap: Why is it warmer in the winter and cooler in the summer in San Francisco than in St. Louis? Look up the two cities on Google Maps if you're not sure where they're located.
+
+## Guided Instruction
+
+1. Discussion: The World: Climate Regions (pp. 44-45)
 
 ## Independent Practice
 
-1. 
+1. Chapter 2.3 Concept Map
 
 ## Assessment
 
