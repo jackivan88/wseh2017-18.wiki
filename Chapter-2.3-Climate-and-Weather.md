@@ -6,6 +6,8 @@ Periods: 6
 1. Prepare _K-W-L: Climate and Weather_ handout
 1. Prepare _Rally Swap: Weather or Climate? and Why Climates Vary_ handout
 1. Prepare _Chapter 2.3 Outline_ handout
+1. Prepare _Rally Swap: Oceans and Climates_ handout
+1. Prepare _Rally Swap: Raging Storms_ handout
 
 ## Objectives
 
