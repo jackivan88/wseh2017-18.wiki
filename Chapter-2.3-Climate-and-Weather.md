@@ -78,17 +78,17 @@ Periods: 6
 
 ## Guided Instruction
 
-1. 
+1. Rally Read: Weather Forecasting and Raging Storms (pp. 46-47)
 
 ## Guided Practice
 
-1. 
+1. Rally Swap: What six kinds of storms are mentioned in your reading?
+1. Rally Swap: What two elements are common in these kinds of storms?
 
 ## Independent Practice
 
-1. 
+1. Chapter 2.3 Assessment
 
 ## Assessment
 
 1. Reading Check: Which storms cover larger areas, tornadoes or hurricanes?
-1. Chapter 2.3 Assessment
