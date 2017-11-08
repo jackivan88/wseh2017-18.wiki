@@ -8,6 +8,7 @@ Periods: 6
 1. Prepare _Chapter 2.3 Outline_ handout
 1. Prepare _Rally Swap: Oceans and Climates_ handout
 1. Prepare _Rally Swap: Raging Storms_ handout
+1. Prepare _Chapter 2.3 Assessment_ handout
 
 ## Objectives
 
