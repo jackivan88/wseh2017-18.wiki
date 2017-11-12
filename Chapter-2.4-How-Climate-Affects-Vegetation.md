@@ -15,7 +15,17 @@ Periods: 3
 ## Guided Instruction
 
 1. Preview Key Terms
+    * **tundra:** an area of cold climate and low-lying vegetation
+    * **canopy:** the layer formed by the uppermost branches of a rain forest
+    * **savanna:** a parklike combination of grasslands and scattered trees
+    * **desert scrub:** desert vegetation that needs little water
+    * **deciduous trees:** trees that lose their leaves seasonally
+    * **coniferous trees:** trees that produce cones to carry seeds
 1. Preview High-Use Vocabulary
+    * **marine:** _adj._ of or relating to the sea
+    * **humid:** _adj._ full of water vapor; moist
+    * **dense:** _adj._ pack in, crowded together
+    * **scatter:** _v._ to throw loosely about in no specific direction
 1. Paragraph Shrinking: Climate and Vegetation (pp. 50-51)
 
 ## Guided Practice
