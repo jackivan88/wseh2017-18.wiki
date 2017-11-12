@@ -26,16 +26,21 @@ Periods: 3
     * **humid:** _adj._ full of water vapor; moist
     * **dense:** _adj._ pack in, crowded together
     * **scatter:** _v._ to throw loosely about in no specific direction
+1. Discussion: What is a good definition for _tropical savanna_ based on the context from p. 52?
 1. Paragraph Shrinking: Climate and Vegetation (pp. 50-51)
 
 ## Guided Practice
 
-1. 
+1. Rally Swap: What are the five broad types of climate?
+1. Rally Swap: What factors are used to distinguish climates?
+1. Rally Swap: What kinds of climates have forests?
+1. Rally Swap: What kinds of climates do not have forests?
+1. Rally Swap: Why do those climates not have forests?
 
 ## Independent Practice
 
-1. 
+1. Graphic Organizer: Climate and Vegetation
 
 ## Assessment
 
-1. 
+1. Reading Check: Why are climate and vegetation related?
