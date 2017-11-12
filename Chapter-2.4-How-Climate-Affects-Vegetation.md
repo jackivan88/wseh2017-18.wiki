@@ -3,7 +3,9 @@ Periods: 3
 
 ## Before the Lesson
 
-1. 
+1. Prepare _I, You, We_ handout for High-Use Vocabulary
+1. Prepare _Rally Swap: Climate and Vegetation_ handout
+1. Prepare _Graphic Organizer: Climate and Vegetation_ handout
 
 ## Objectives
 
@@ -21,7 +23,7 @@ Periods: 3
     * **desert scrub:** desert vegetation that needs little water
     * **deciduous trees:** trees that lose their leaves seasonally
     * **coniferous trees:** trees that produce cones to carry seeds
-1. Preview High-Use Vocabulary
+1. Preview High-Use Vocabulary (I, You, We)
     * **marine:** _adj._ of or relating to the sea
     * **humid:** _adj._ full of water vapor; moist
     * **dense:** _adj._ pack in, crowded together
