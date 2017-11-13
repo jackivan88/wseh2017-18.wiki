@@ -5,7 +5,7 @@ Periods: 3
 
 1. Prepare _I, You, We_ handout for High-Use Vocabulary
 1. Prepare _Rally Swap: Climate and Vegetation_ handout
-1. Prepare _Graphic Organizer: Climate and Vegetation_ handout
+1. Prepare _Graphic Organizer: Five Basic Climates_ handout
 
 ## Objectives
 
@@ -41,7 +41,7 @@ Periods: 3
 
 ## Independent Practice
 
-1. Graphic Organizer: Climate and Vegetation
+1. Graphic Organizer: Five Basic Climates
 
 ## Assessment
 
