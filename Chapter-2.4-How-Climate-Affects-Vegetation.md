@@ -46,3 +46,37 @@ Periods: 3
 ## Assessment
 
 1. Reading Check: Why are climate and vegetation related?
+
+## Guided Instruction
+
+1. Rally Read: Earth's Vegetation Regions and The World: Natural Vegetation (pp. 51-53)
+
+## Guided Practice
+
+1. _Vegetation Regions: Continents_ handout
+
+## Independent Practice
+
+1. 
+
+## Assessment
+
+1. Reading Check: What types of vegetation grow in deserts?
+
+## Guided Instruction
+
+1. Paragraph Shrinking: Vertical Climate Zones (p. 54)
+
+## Guided Practice
+
+1. Rally Swap: Why do mountains have a vertical climate?
+1. Rally Swap: What kinds of clothing would you need at different stages of climbing a mountain?
+
+## Independent Practice
+
+1. 
+
+## Assessment
+
+1. Reading Check:
+1. _Chapter 2.4 Assessment_ handout
