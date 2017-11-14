@@ -55,10 +55,6 @@ Periods: 3
 
 1. _Vegetation Regions: Continents_ handout
 
-## Independent Practice
-
-1. 
-
 ## Assessment
 
 1. Reading Check: What types of vegetation grow in deserts?
@@ -72,11 +68,7 @@ Periods: 3
 1. Rally Swap: Why do mountains have a vertical climate?
 1. Rally Swap: What kinds of clothing would you need at different stages of climbing a mountain?
 
-## Independent Practice
-
-1. 
-
 ## Assessment
 
-1. Reading Check:
+1. Reading Check: How does vegetation change with elevation?
 1. _Chapter 2.4 Assessment_ handout
