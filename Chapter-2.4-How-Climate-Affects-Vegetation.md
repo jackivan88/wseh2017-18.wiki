@@ -3,11 +3,12 @@ Periods: 3
 
 ## Before the Lesson
 
-1. Prepare _I, You, We_ handout for High-Use Vocabulary
+1. ~Prepare _I, You, We_ handout for High-Use Vocabulary~
 1. Prepare _Rally Swap: Climate and Vegetation_ handout
 1. Prepare _Graphic Organizer: Five Basic Climates_ handout
 1. Prepare _Concept Map: Vegetation Regions: Continents_ handout
 1. Prepare _Rally Swap: Vertical Climate Zones_ handout
+1. Prepare _Chapter 2.4 Assessment_ handout
 
 ## Objectives
 
