@@ -22,13 +22,13 @@
 
 ### Chapter 3 Earth's Human Geography
 
-Chapter 3.1 Population
+[[Chapter 3.1 Population]]
 
-Chapter 3.2 Migration
+[[Chapter 3.2 Migration]]
 
-Chapter 3.3 Economic Systems
+[[Chapter 3.3 Economic Systems]]
 
-Chapter 3.4 Political Systems
+[[Chapter 3.4 Political Systems]]
 
 ### Chapter 4 Cultures of the World 
 
