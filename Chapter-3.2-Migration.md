@@ -1,5 +1,5 @@
 Text: _ETELBD_ pp. 67-71  
-Periods: 2
+Periods: 3
 
 ## Before the Lesson
 
