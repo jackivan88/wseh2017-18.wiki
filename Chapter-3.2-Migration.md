@@ -44,18 +44,23 @@ Periods: 2
 
 ## Guided Instruction
 
-1. 
+1. Discussion: What are some problems we face when a lot of people move into cities in a short amount of time?
+1. Paragraph Shrinking: Urbanization (pp. 70-71)
 
 ## Guided Practice
 
-1. 
+1. Rally Swap: Study the _World Urban and Rural Populations, 1800-2000_ graph. What percent of the world's people lived in cities in 1800?
+1. Rally Swap: Study the _World Urban and Rural Populations, 1800-2000_ graph. Based on the information from the graph, how do you think the world's rural and urban populations will compare in 2050?
+1. Rally Swap: What is the general trend in population movement since 1800?
+1. Rally Swap: What is the reason for this trend?
+1. Rally Swap: Study the picture on p. 71. Do you think that this city has a high population density or a low population density?
 
 ## Independent Practice
 
-1. 
+1. Graphic Organizer: Voluntary Migration, Involuntary Migration, and Urbanization
 
 ## Assessment
 
-1. Reading Check: 
+1. Reading Check: How is the population of urban areas changing in Africa, Asia, and Latin America?
 1. Chapter 3.2 Terms Quiz
 1. Chapter 3.2 Assessment
