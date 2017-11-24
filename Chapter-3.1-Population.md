@@ -3,7 +3,12 @@ Periods: 3
 
 ## Before the Lesson
 
-1. 
+1. Print _I, You, We_ handout
+1. Prepare _Rally Swap: Population Distribution_ handout
+1. Prepare _Rally Swap: Population Density_ handout
+1. Prepare _Rally Swap: Population Growth_ handout
+1. Prepare Chapter 3.1 Terms Quiz
+1. Prepare Chapter 3.1 Assessment
 
 ## Objectives
 
