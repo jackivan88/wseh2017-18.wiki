@@ -66,6 +66,7 @@ Ask students to study the picture on pp. 58-59. Direct their attention to the ca
 ## Assessment
 
 1. Reading Check: Which has a higher population density, a city or an area in the countryside?
+1. Chapter 3.1 Terms Quiz
 
 ## Guided Instruction
 
@@ -91,3 +92,4 @@ Ask students to study the picture on pp. 58-59. Direct their attention to the ca
 ## Assessment
 
 1. Reading Check: Why have populations risen rapidly in recent times?
+1. Chapter 3.1 Assessment
