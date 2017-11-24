@@ -1,6 +1,11 @@
+Text: _ETELBD_ pp. 74-79  
+Periods: 4
+
 ## Before the Lesson
 
-1. 
+1. Print _I, You, We_ handout
+1. Prepare _Rally Swap: Different Kinds of Economies_ handout
+1. Prepare _Graphic Organizer: Economic Systems_ Word document
 
 ## Objectives
 
@@ -22,6 +27,24 @@
     * **value:** _n._ worth
     * **alliance:** _n._ a union
 1. Paragraph Shrinking: Different Kinds of Economies (pp. 74-75)
+1. Discussion: Capitalism, Communism, and Mixed Economies
+
+## Guided Practice
+
+1. Rally Swap: What kind of economy does the United States have?
+1. Rally Swap: Study the picture on p. 75. Would you expect to find a busy stock exchange in a communist economy? Why or why not?
+
+## Independent Practice
+
+1. Graphic Organizer: Economic Systems
+
+## Assessment
+
+1. Reading Check: What are the differences between capitalism and communism?
+
+## Guided Instruction
+
+1. 
 
 ## Guided Practice
 
@@ -33,4 +56,20 @@
 
 ## Assessment
 
-1. Reading Check: What are the differences between capitalism and communism?
+1. 
+
+## Guided Instruction
+
+1. 
+
+## Guided Practice
+
+1. 
+
+## Independent Practice
+
+1. 
+
+## Assessment
+
+1. 
