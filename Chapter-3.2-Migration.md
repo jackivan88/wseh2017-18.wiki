@@ -3,7 +3,9 @@ Periods: 2
 
 ## Before the Lesson
 
-1. 
+1. Print _I, You, We_ handout
+1. Prepare _Rally Swap: Why People Migrate_ handout
+1. Prepare _Graphic Organizer: Voluntary Migration, Involuntary Migration, and Urbanization_ handout
 
 ## Objectives
 
@@ -14,7 +16,7 @@ Periods: 2
 ## Guided Instruction
 
 1. Preview Key Terms
-1. Preview High-Use Vocabulary
+1. Preview High-Use Vocabulary: _I, You, We_ handout
 1. Rally Read: Why People Migrate and Migration in South Asia (pp. 67-69)
 
 ## Guided Practice
@@ -29,8 +31,8 @@ Periods: 2
 
 ## Independent Practice
 
-1. 
+1. Graphic Organizer: Voluntary Migration, Involuntary Migration, and Urbanization
 
 ## Assessment
 
-1. Reading Check: 
+1. Reading Check: Why do people migrate?
