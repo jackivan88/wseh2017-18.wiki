@@ -18,7 +18,14 @@ Periods: 2
 ## Guided Instruction
 
 1. Preview Key Terms
+    * **migration:** the movement of people from one place or region to another
+    * **immigrants:** people who move into one country from another
+    * **urbanization:** the movement of people to cities, and the growth of cities
+    * **rural:** located in the countryside
+    * **urban:** located in cities and towns
 1. Preview High-Use Vocabulary: _I, You, We_ handout
+    * **theory:** _n._ an idea or belief about how something is done
+    * **unique:** _adj._ being the only one, having no equal
 1. Rally Read: Why People Migrate and Migration in South Asia (pp. 67-69)
 
 ## Guided Practice
