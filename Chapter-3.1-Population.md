@@ -41,7 +41,7 @@ Ask students to study the picture on pp. 58-59. Direct their attention to the ca
 
 1. Rally Swap: What do regions with larger populations have in common?
 1. Rally Swap: How did changes in technology affect the distribution of population?
-1. Rally Swap: Study _The World: Early Farming and Modern Industry_ map on p. 61. Which regions of the world have long histories of farming? Use cardinal directions for specific 
+1. Rally Swap: Study _The World: Early Farming and Modern Industry_ map on p. 61. Which regions of the world have long histories of farming? Use cardinal directions for specific parts of continents.
 
 ## Independent Practice
 
