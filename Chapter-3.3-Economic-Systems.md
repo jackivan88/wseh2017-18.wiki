@@ -77,8 +77,8 @@ Periods: 4
 
 ## Independent Practice
 
-1. 
+1. Graphic Organizer: Economic Systems
 
 ## Assessment
 
-1. 
+1. Reading Check: Why do countries trade with one another?
