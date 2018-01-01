@@ -1,11 +1,12 @@
-Text: _ETELBD_ pp. 74-79  
+Text: _WSEH_ pp. 74-79  
 Periods: 4
 
 ## Before the Lesson
 
-1. Print _I, You, We_ handout
-1. Prepare _Rally Swap: Different Kinds of Economies_ handout
-1. Prepare _Graphic Organizer: Economic Systems_ handout
+1. Print I, You, We handout
+1. Prepare Rally Swap: Different Kinds of Economies handout
+1. Prepare Graphic Organizer: Economic Systems handout
+1. Prepare Graphic Organizer: How Does World Trade Work? handout
 
 ## Objectives
 
@@ -65,11 +66,14 @@ Periods: 4
 
 ## Guided Instruction
 
+1. Discussion: What type of chart is How Does World Trade Work on p. 78? _It is a flow chart._
+1. Graphic Organizer: How Does World Trade Work?
 1. Paragraph Shrinking: World Trade Patterns (pp. 78-79)
 
 ## Guided Practice
 
-1. 
+1. Rally Swap: What might be some benefits of belonging to a trade alliance?
+1. Rally Swap: What might be some drawbacks of belonging to a trade alliance?
 
 ## Independent Practice
 
