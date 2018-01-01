@@ -7,6 +7,7 @@ Periods: 4
 1. Prepare Rally Swap: Different Kinds of Economies handout
 1. Prepare Graphic Organizer: Economic Systems handout
 1. Prepare Graphic Organizer: How Does World Trade Work? handout
+1. Prepare Chapter 3.3 Assessment handout
 
 ## Objectives
 
@@ -82,3 +83,4 @@ Periods: 4
 ## Assessment
 
 1. Reading Check: Why do countries trade with one another?
+1. Chapter 3.3 Assessment
