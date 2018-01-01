@@ -11,7 +11,11 @@
 
 ## Guided Instruction
 
-1. 
+1. Preview Key Terms
+1. Preview High-Use Vocabulary
+    * **surround:** _v._ to shut in on all sides
+    * **dispute:** _n._ an argument or disagreement
+1. Paragraph Shrinking: Types of States (pp. 80-81)
 
 ## Guided Practice
 
