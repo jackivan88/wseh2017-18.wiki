@@ -75,6 +75,7 @@ Periods: 4
 
 1. Rally Swap: What might be some benefits of belonging to a trade alliance?
 1. Rally Swap: What might be some drawbacks of belonging to a trade alliance?
+1. Rally Swap: Study the picture on p. 79. How does technology make world trade easier?
 
 ## Independent Practice
 
