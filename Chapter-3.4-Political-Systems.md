@@ -12,6 +12,9 @@
 ## Guided Instruction
 
 1. Preview Key Terms
+    * **government:**
+    * **state:**
+    * **
 1. Preview High-Use Vocabulary
     * **surround:** _v._ to shut in on all sides
     * **dispute:** _n._ an argument or disagreement
